@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "btzsulvax0U4hG8DJ3/y0gxzjfs6crc2caQbhwnAyTHvkh6L1J7U5QlweNGsUMU1aHyRcUS3tmA1Yll4jdNBRQ==",
+  "dgSpecHash": "Cdtd+8vYXxknV8erDIalNbgOhoU6hXzQLG1syc4g/wMotqKkxKnZd828V2ENsOPqCuPmHGEqucBDHQYpKFD4NA==",
   "success": true,
-  "projectFilePath": "/home/pseudomortus/Documents/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj",
+  "projectFilePath": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

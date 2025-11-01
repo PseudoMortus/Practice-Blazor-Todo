@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/obj/Debug/net8.0/scopedcss/projectbundle/Todo-List.bundle.scp.css",
+      "PackagePath": "staticwebassets/Todo-List.bundle.scp.css"
+    },
+    {
+      "Id": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/wwwroot/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/wwwroot/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Todo-List.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Todo-List.props",
+      "PackagePath": "build\\Todo-List.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Todo-List.props",
+      "PackagePath": "buildMultiTargeting\\Todo-List.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Todo-List.props",
+      "PackagePath": "buildTransitive\\Todo-List.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

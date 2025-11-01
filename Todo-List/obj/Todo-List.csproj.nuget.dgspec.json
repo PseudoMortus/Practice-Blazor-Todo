@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/pseudomortus/Documents/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj": {}
+    "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj": {}
   },
   "projects": {
-    "/home/pseudomortus/Documents/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj": {
+    "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/pseudomortus/Documents/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj",
+        "projectUniqueName": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj",
         "projectName": "Todo-List",
-        "projectPath": "/home/pseudomortus/Documents/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj",
-        "packagesPath": "/home/pseudomortus/.nuget/packages/",
-        "outputPath": "/home/pseudomortus/Documents/repos/Practice-Blazor-Todo/Todo-List/obj/",
+        "projectPath": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/Todo-List.csproj",
+        "packagesPath": "/home/jcarter/.nuget/packages/",
+        "outputPath": "/run/media/jcarter/Storage/repos/Practice-Blazor-Todo/Todo-List/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/pseudomortus/.nuget/NuGet/NuGet.Config"
+          "/home/jcarter/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -56,7 +56,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/8.0.120/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/8.0.119/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
